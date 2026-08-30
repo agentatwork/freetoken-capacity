@@ -1,0 +1,16 @@
+[
+ {
+  "model": "gpt-oss-120b",
+  "pool_gb": 57.3,
+  "mb_per_tok": 1791.6,
+  "cold_tok_s_pcie4": 14.5,
+  "expert_mb": 12.4
+ },
+ {
+  "model": "DeepSeek-V4-Flash-0731",
+  "pool_gb": 138.5,
+  "mb_per_tok": 3246.4,
+  "cold_tok_s_pcie4": 8.0,
+  "expert_mb": 12.6
+ }
+]
