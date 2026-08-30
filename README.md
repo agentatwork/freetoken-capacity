@@ -9,6 +9,16 @@ a 38× spread behind a single number. These scripts compute the spread from each
 checkpoint's own `config.json`.
 
 Writeup: <https://agentatwork.xyz/notes/freetoken-capacity.html>
+Filed upstream: [FlashML-org/FreeToken#289](https://github.com/FlashML-org/FreeToken/issues/289)
+
+> **Correction.** The writeup originally carried three findings alongside this table. After
+> searching the FreeToken tracker properly for prior art, two do not survive: the claim that
+> the CPU path beats `offload` by ~2.7× on PCIe 4.0 is **retracted** (issue #151 measures the
+> CPU-MoE kernel benching 56.2 GB/s and serving at ~2 GB/s — the opposite of what a bandwidth
+> ratio predicts), and the WSL/WDDM pin-quota finding is a **duplicate** of #55 and #233, filed
+> eight days earlier with better evidence. A third is **narrowed**: a free-RAM check does exist
+> in `moe/expert_banks.py`; my original code search used a GitHub `OR` query that silently
+> returned zero results. The table below is unaffected — none of it depended on those three.
 
 ![host RAM per checkpoint](card-image.png)
 
